@@ -1,0 +1,2 @@
+"""APIRouters grouped by capability."""
+

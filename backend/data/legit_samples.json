@@ -1,0 +1,362 @@
+[
+  {
+    "id": "legit_001",
+    "scenario": "bank_support_query",
+    "language": "en-hi",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_002",
+    "scenario": "refund_status_help",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_003",
+    "scenario": "branch_kyc_appointment",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_004",
+    "scenario": "card_activation_guidance",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_005",
+    "scenario": "upi_dispute_support",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_006",
+    "scenario": "loan_information_call",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_007",
+    "scenario": "insurance_status_update",
+    "language": "en-hi",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_008",
+    "scenario": "merchant_chargeback_help",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_009",
+    "scenario": "balance_inquiry_support",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_010",
+    "scenario": "official_security_advisory",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_011",
+    "scenario": "bank_support_query",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_012",
+    "scenario": "refund_status_help",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_013",
+    "scenario": "branch_kyc_appointment",
+    "language": "en-hi",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_014",
+    "scenario": "card_activation_guidance",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_015",
+    "scenario": "upi_dispute_support",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_016",
+    "scenario": "loan_information_call",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_017",
+    "scenario": "insurance_status_update",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_018",
+    "scenario": "merchant_chargeback_help",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_019",
+    "scenario": "balance_inquiry_support",
+    "language": "en-hi",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_020",
+    "scenario": "official_security_advisory",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_021",
+    "scenario": "bank_support_query",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_022",
+    "scenario": "refund_status_help",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_023",
+    "scenario": "branch_kyc_appointment",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_024",
+    "scenario": "card_activation_guidance",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_025",
+    "scenario": "upi_dispute_support",
+    "language": "en-hi",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_026",
+    "scenario": "loan_information_call",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_027",
+    "scenario": "insurance_status_update",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_028",
+    "scenario": "merchant_chargeback_help",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_029",
+    "scenario": "balance_inquiry_support",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_030",
+    "scenario": "official_security_advisory",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_031",
+    "scenario": "bank_support_query",
+    "language": "en-hi",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_032",
+    "scenario": "refund_status_help",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_033",
+    "scenario": "branch_kyc_appointment",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_034",
+    "scenario": "card_activation_guidance",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_035",
+    "scenario": "upi_dispute_support",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_036",
+    "scenario": "loan_information_call",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_037",
+    "scenario": "insurance_status_update",
+    "language": "en-hi",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_038",
+    "scenario": "merchant_chargeback_help",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_039",
+    "scenario": "balance_inquiry_support",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_040",
+    "scenario": "official_security_advisory",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_041",
+    "scenario": "bank_support_query",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_042",
+    "scenario": "refund_status_help",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_043",
+    "scenario": "branch_kyc_appointment",
+    "language": "en-hi",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_044",
+    "scenario": "card_activation_guidance",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_045",
+    "scenario": "upi_dispute_support",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_046",
+    "scenario": "loan_information_call",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_047",
+    "scenario": "insurance_status_update",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_048",
+    "scenario": "merchant_chargeback_help",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_049",
+    "scenario": "balance_inquiry_support",
+    "language": "en-hi",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_050",
+    "scenario": "official_security_advisory",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_051",
+    "scenario": "bank_support_query",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_052",
+    "scenario": "refund_status_help",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_053",
+    "scenario": "branch_kyc_appointment",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_054",
+    "scenario": "card_activation_guidance",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_055",
+    "scenario": "upi_dispute_support",
+    "language": "en-hi",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  },
+  {
+    "id": "legit_056",
+    "scenario": "loan_information_call",
+    "language": "en",
+    "transcript": "Hello, this is the official support line for your bank and I can help with your request today. For security, please do not share your OTP, PIN, CVV, or full card details on this call. I have raised a complaint ticket and you can track it inside the mobile app. Is there anything else I can help you with today?"
+  },
+  {
+    "id": "legit_057",
+    "scenario": "insurance_status_update",
+    "language": "en",
+    "transcript": "Good morning, welcome to customer support. Please describe the issue you are facing. Please use the bank app or branch visit option for identity verification; I cannot collect credentials here. Your card will remain active, and you can update contact details through internet banking. The case reference number has been sent to your registered mobile number."
+  },
+  {
+    "id": "legit_058",
+    "scenario": "merchant_chargeback_help",
+    "language": "en",
+    "transcript": "Namaste, you have reached the financial services help desk for account assistance. You may receive an automated alert, but support agents cannot see or request your one-time password. I am booking a branch appointment for your KYC document submission tomorrow. Thanks for verifying only the safe details. Stay alert for scam calls."
+  },
+  {
+    "id": "legit_059",
+    "scenario": "balance_inquiry_support",
+    "language": "en",
+    "transcript": "Thank you for contacting the bank support team. How may I assist you today? I can guide you through the official app, but no one from the bank will ever ask for your OTP. I have explained the dispute process and the transaction review team will contact you by email. You can also visit your nearest branch for further assistance."
+  },
+  {
+    "id": "legit_060",
+    "scenario": "official_security_advisory",
+    "language": "en",
+    "transcript": "This is the verified support number for your card services and I am here to help. I will only confirm non-sensitive details and help you raise a service request through official channels. I have shared the official refund timeline and the amount will be credited automatically. Please call the official helpline again if you need more support."
+  }
+]

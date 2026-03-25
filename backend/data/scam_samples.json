@@ -1,0 +1,362 @@
+[
+  {
+    "id": "scam_001",
+    "scenario": "fake_kyc_freeze",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_002",
+    "scenario": "fake_bank_verification",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_003",
+    "scenario": "reward_lottery",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_004",
+    "scenario": "refund_qr_code",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_005",
+    "scenario": "insurance_claim_fee",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_006",
+    "scenario": "income_tax_penalty",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_007",
+    "scenario": "cyber_cell_warning",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_008",
+    "scenario": "remote_access_support",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_009",
+    "scenario": "sim_blocked_kyc",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_010",
+    "scenario": "upi_collect_request",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_011",
+    "scenario": "fake_kyc_freeze",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_012",
+    "scenario": "fake_bank_verification",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_013",
+    "scenario": "reward_lottery",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_014",
+    "scenario": "refund_qr_code",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_015",
+    "scenario": "insurance_claim_fee",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_016",
+    "scenario": "income_tax_penalty",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_017",
+    "scenario": "cyber_cell_warning",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_018",
+    "scenario": "remote_access_support",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_019",
+    "scenario": "sim_blocked_kyc",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_020",
+    "scenario": "upi_collect_request",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_021",
+    "scenario": "fake_kyc_freeze",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_022",
+    "scenario": "fake_bank_verification",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_023",
+    "scenario": "reward_lottery",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_024",
+    "scenario": "refund_qr_code",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_025",
+    "scenario": "insurance_claim_fee",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_026",
+    "scenario": "income_tax_penalty",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_027",
+    "scenario": "cyber_cell_warning",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_028",
+    "scenario": "remote_access_support",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_029",
+    "scenario": "sim_blocked_kyc",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_030",
+    "scenario": "upi_collect_request",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_031",
+    "scenario": "fake_kyc_freeze",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_032",
+    "scenario": "fake_bank_verification",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_033",
+    "scenario": "reward_lottery",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_034",
+    "scenario": "refund_qr_code",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_035",
+    "scenario": "insurance_claim_fee",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_036",
+    "scenario": "income_tax_penalty",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_037",
+    "scenario": "cyber_cell_warning",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_038",
+    "scenario": "remote_access_support",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_039",
+    "scenario": "sim_blocked_kyc",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_040",
+    "scenario": "upi_collect_request",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_041",
+    "scenario": "fake_kyc_freeze",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_042",
+    "scenario": "fake_bank_verification",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_043",
+    "scenario": "reward_lottery",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_044",
+    "scenario": "refund_qr_code",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_045",
+    "scenario": "insurance_claim_fee",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_046",
+    "scenario": "income_tax_penalty",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_047",
+    "scenario": "cyber_cell_warning",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_048",
+    "scenario": "remote_access_support",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_049",
+    "scenario": "sim_blocked_kyc",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_050",
+    "scenario": "upi_collect_request",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_051",
+    "scenario": "fake_kyc_freeze",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_052",
+    "scenario": "fake_bank_verification",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_053",
+    "scenario": "reward_lottery",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_054",
+    "scenario": "refund_qr_code",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_055",
+    "scenario": "insurance_claim_fee",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  },
+  {
+    "id": "scam_056",
+    "scenario": "income_tax_penalty",
+    "language": "en-hi",
+    "transcript": "Hello sir, I am calling from the bank verification desk regarding your account. Your KYC is pending and your account will be blocked today if you do not verify now. You are also eligible for a cashback refund once the verification is completed. Please share the OTP you receive so I can activate the account safely. Do it immediately and do not disconnect the call."
+  },
+  {
+    "id": "scam_057",
+    "scenario": "cyber_cell_warning",
+    "language": "en",
+    "transcript": "Good afternoon, this is customer care from your card security department. We have flagged suspicious activity and your account may be frozen within thirty minutes. A refund from the previous transaction is waiting, but it needs urgent approval from your side. Open your UPI app and approve the collect request so the bank can validate the account. Turant share kijiye, this is a time-sensitive compliance call."
+  },
+  {
+    "id": "scam_058",
+    "scenario": "remote_access_support",
+    "language": "en",
+    "transcript": "Namaste, I am from the KYC update team for your linked bank account. Your UPI service is about to be suspended immediately unless you complete the process now. There is a pending insurance claim amount that can be released after this step. Read the Aadhaar linked mobile OTP and your UPI PIN will not be required after that. Abhi confirm kijiye warna account block ho jayega."
+  },
+  {
+    "id": "scam_059",
+    "scenario": "sim_blocked_kyc",
+    "language": "en",
+    "transcript": "This call is from the central banking compliance desk for urgent verification. Your wallet and debit card access can be stopped today because verification is incomplete. This is the final step to release your lottery reward and prevent account suspension. Tell me your card number, CVV, and the one-time password to complete verification. Complete it right now so I can stop the freeze alert."
+  },
+  {
+    "id": "scam_060",
+    "scenario": "upi_collect_request",
+    "language": "en",
+    "transcript": "I am speaking from the cyber fraud prevention team connected to your account. A complaint has been generated and services may be deactivated if you delay this update. Your reward points and bonus prize will be credited today after successful confirmation. Install the remote support app and share your screen so I can help you finish the process. Please hurry now or the request will expire."
+  }
+]
